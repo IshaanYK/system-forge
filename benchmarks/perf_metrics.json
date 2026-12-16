@@ -1,12 +1,12 @@
 {
   "benchmarks": {
-    "ring_buffer_push_pop_ops_sec": 2818569.2534,
-    "lru_cache_hit_latency_ns": 41.3888,
-    "eviction_amortized_overhead_ns": 53.4252
+    "ring_buffer_push_pop_ops_sec": 2799246.4072,
+    "lru_cache_hit_latency_ns": 42.0095,
+    "eviction_amortized_overhead_ns": 54.0265
   },
   "status": "passing",
   "reliability_score": 99.7,
-  "last_evaluated": "2026-12-16T06:16:24Z",
-  "evaluation_cycle": 5948,
-  "telemetry_signature": "45ff717f2ad1"
+  "last_evaluated": "2026-12-16T06:31:24Z",
+  "evaluation_cycle": 5949,
+  "telemetry_signature": "43b73c06af1c"
 }
